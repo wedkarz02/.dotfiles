@@ -3,6 +3,7 @@ vim.keymap.set("n", "<Esc>", "<cmd>nohlsearch<CR>", { desc = "Turn off the searc
 vim.keymap.set("v", "<leader>y", '"+y', { desc = "Yank to the plus register (system clipboard)" })
 vim.keymap.set({ "n", "v" }, "<leader>p", '"+p', { desc = "Paste from the plus register (system clipboard)" })
 
+vim.keymap.set("n", "<leader>d", vim.diagnostic.open_float, { desc = "Open [D]iagnostics in a floating window" })
 vim.keymap.set("n", "<leader>q", vim.diagnostic.setloclist, { desc = "Open diagnostics [Q]uickfix list" })
 
 vim.keymap.set("t", "<Esc><Esc>", "<C-\\><C-n>", { desc = "Exit terminal mode" })
