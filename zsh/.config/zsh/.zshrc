@@ -31,8 +31,8 @@ source "$HOME/.local/bin/fzf-git.sh"
 # Init starship prompt
 eval "$(starship init zsh)"
 
-# Attach to the "base" tmux session if $TMUX_AUTOSTART is set
+# Attach to the "dev" tmux session if $TMUX_AUTOSTART is set
 if command -v tmux &> /dev/null && [ -z "$TMUX" ] && $TMUX_AUTOSTART; then
-  tmux attach-session -t base || tmux new-session -s base
+  tmux attach-session -t dev || tmux new-session -s dev
 fi
 

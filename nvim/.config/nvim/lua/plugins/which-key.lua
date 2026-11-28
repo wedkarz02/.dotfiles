@@ -7,6 +7,7 @@ WhichKey.setup({
   spec = {
     { "<leader>s", group = "[S]earch" },
     { "<leader>t", group = "[T]oggle" },
+    { "<leader>l", group = "[L]aTeX" },
     { "gr", group = "LSP Actions", mode = { "n" } },
   },
 })

@@ -42,6 +42,7 @@ vim.lsp.config("*", { capabilities = capabilities })
 local servers = {
   rust_analyzer = {},
   pyright = {},
+  texlab = {},
   lua_ls = {
     settings = {
       Lua = {

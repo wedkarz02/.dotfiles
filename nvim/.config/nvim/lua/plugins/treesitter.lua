@@ -22,6 +22,7 @@ local ensure_installed = {
   "css",
   "json",
   "toml",
+  "latex",
 }
 
 Treesitter.install(ensure_installed)
@@ -29,6 +30,8 @@ Treesitter.install(ensure_installed)
 vim.api.nvim_create_autocmd("FileType", {
   pattern = "*",
   callback = function(args)
+    if args.match == "tex" then return end
+
     local buf = args.buf
     local ft = vim.bo[buf].filetype
 
