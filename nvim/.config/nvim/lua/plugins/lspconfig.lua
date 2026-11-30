@@ -49,6 +49,9 @@ local servers = {
       },
     },
   },
+  hls = {
+    filetypes = { "haskell", "lhaskell", "cabal" },
+  },
   lua_ls = {
     settings = {
       Lua = {

@@ -22,6 +22,10 @@ source "$HOME/.cargo/env"
 # Setup nvm
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
 
+
+# Setup GHCup
+[ -f "/home/wedkarz/.ghcup/env" ] && . "/home/wedkarz/.ghcup/env"
+
 # Setup fzf keybindings and fuzzy completion
 source <(fzf --zsh)
 
